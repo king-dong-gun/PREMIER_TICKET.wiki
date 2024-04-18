@@ -1,1 +1,8 @@
-Welcome to the PREMIER_TICKET wiki!
+## PREMIER_TICKET 미니프로젝트(PKUN_JDBC)
+
+### 목차
+
+1. 프로젝트 개요
+2. 데이터 베이스 명세서
+3. 프로젝트 설명
+4. 수정사안
